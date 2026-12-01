@@ -351,10 +351,10 @@ export default function Projects() {
                             </svg>
                         </div>
                         <h3 className="text-2xl font-medium text-gray-400 mb-2">
-                            No projects found
+                            No projects yet
                         </h3>
                         <p className="text-gray-500 mb-6">
-                            Try adjusting your filters or search query
+                            New work will be added here soon
                         </p>
                         {hasActiveFilters && (
                             <button

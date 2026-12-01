@@ -30,7 +30,7 @@ import { useEffect, useState } from "react";
 export default function Home() {
     const [githubStats, setGithubStats] = useState({
         repos: 40,
-        projects: 11,
+        projects: 0,
         experience: "2+",
     });
 
