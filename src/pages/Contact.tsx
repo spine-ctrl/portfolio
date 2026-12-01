@@ -144,7 +144,7 @@ export default function Contact() {
                                             GitHub
                                         </h3>
                                         <p className="text-gray-400 text-sm">
-                                            40+ repositories • Open source
+                                            Public repositories • Open source
                                             contributions
                                         </p>
                                     </div>

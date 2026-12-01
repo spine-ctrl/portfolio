@@ -29,9 +29,9 @@ import { useEffect, useState } from "react";
 
 export default function Home() {
     const [githubStats, setGithubStats] = useState({
-        repos: 40,
+        repos: 0,
         projects: 0,
-        experience: "2+",
+        experience: "1+",
     });
 
     useEffect(() => {
@@ -57,9 +57,29 @@ export default function Home() {
             window.requestAnimationFrame(step);
         };
 
-        animateValue(0, 40, 1000, (val) =>
-            setGithubStats((prev) => ({ ...prev, repos: val })),
-        );
+        let cancelled = false;
+
+        // Pull the public repository count from the GitHub account
+        fetch("https://api.github.com/users/spine-ctrl")
+            .then((response) =>
+                response.ok
+                    ? (response.json() as Promise<{ public_repos?: number }>)
+                    : null,
+            )
+            .then((data) => {
+                const repos = data?.public_repos;
+                if (cancelled || typeof repos !== "number") return;
+                animateValue(0, repos, 1000, (val) =>
+                    setGithubStats((prev) => ({ ...prev, repos: val })),
+                );
+            })
+            .catch(() => {
+                // Leave the count at zero if the GitHub API is unavailable
+            });
+
+        return () => {
+            cancelled = true;
+        };
     }, []);
 
     return (
@@ -462,11 +482,11 @@ export default function Home() {
                                     </p>
                                 </div>
                                 <span className="text-sm text-gray-400 bg-background-button/50 px-3 py-1 rounded-full w-fit">
-                                    2023 - Present
+                                    2025 - Present
                                 </span>
                             </div>
                             <p className="text-gray-300 leading-relaxed">
-                                More than two years working independently on
+                                More than a year working independently on
                                 web products of all shapes and sizes — from SaaS
                                 dashboards to online stores. I handle everything
                                 from the first wireframe to deployment, with an
