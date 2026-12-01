@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { projects, projectsData } from "@/assets/projects";
 import { useState, useMemo, useEffect, useRef } from "react";
 import { Search, X } from "lucide-react";
+import Footer from "@/components/Footer";
 
 interface ProjectCardProps {
     title: string;
@@ -392,14 +393,7 @@ export default function Projects() {
                     </div>
                 )}
             </div>
-            <div className="mt-16 md:mt-24 pt-6 mb-18 md:pt-8 border-t-2 border-background-card ">
-                <div className="flex flex-col md:flex-row justify-between items-center text-sm leading-2">
-                    <div className="mb-4 md:mb-0">
-                        Saksham Singh · ©2024
-                    </div>
-                    <div>Edited Times - 114</div>
-                </div>
-            </div>
+            <Footer />
         </div>
     );
 }

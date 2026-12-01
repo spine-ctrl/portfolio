@@ -33,7 +33,7 @@ export const projectsData: Record<string, ProjectData> = {
             "Wise - (null)",
         ],
         liveUrl: "https://gamestash.net/",
-        githubUrl: "https://github.com/sakshamsingh/Gamestash",
+        githubUrl: "https://github.com/spine-ctrl/Gamestash",
         features: [
             "Script marketplace: browse, purchase, and sell code scripts",
             "Modern UI built with Radix UI components and Tailwind CSS",
@@ -103,7 +103,7 @@ export const projectsData: Record<string, ProjectData> = {
         imageUrl: "/Orangy/image.png",
         technologies: ["React", "TypeScript", "Firebase", "Tailwind CSS"],
         liveUrl: "https://note-book-gamma.vercel.app/",
-        githubUrl: "https://github.com/sakshamsingh/NoteBook",
+        githubUrl: "https://github.com/spine-ctrl/NoteBook",
         features: [
             "Real-time synchronization across devices",
             "Markdown support for rich text formatting",
@@ -123,7 +123,7 @@ export const projectsData: Record<string, ProjectData> = {
         imageUrl: "/ArcHide/image.png",
         technologies: ["Next.js", "Tailwind CSS", "React"],
         liveUrl: "https://arc-hide.vercel.app/",
-        githubUrl: "https://github.com/sakshamsingh/ArcHide",
+        githubUrl: "https://github.com/spine-ctrl/ArcHide",
         features: [
             "UI design concept only",
             "Customizable achievement templates design",
@@ -143,7 +143,7 @@ export const projectsData: Record<string, ProjectData> = {
         imageUrl: "/heroic/image.png",
         technologies: ["React", "Vite", "Node.js", "Bun", "Tailwind"],
         liveUrl: "https://heroic-studio.vercel.app/",
-        githubUrl: "https://github.com/sakshamsingh/heroic-studio-showcase",
+        githubUrl: "https://github.com/spine-ctrl/heroic-studio-showcase",
         features: [
             "Custom plugin configuration showcase",
             "Server optimization demonstrations",
@@ -195,7 +195,7 @@ export const projectsData: Record<string, ProjectData> = {
             "PostgreSQL",
         ],
         liveUrl: "https://dev.gamestash.net",
-        githubUrl: "https://github.com/sakshamsingh/GamestashV2",
+        githubUrl: "https://github.com/spine-ctrl/GamestashV2",
         features: [
             "Improved performance and scalability",
             "Enhanced user interface",
@@ -224,7 +224,7 @@ export const projectsData: Record<string, ProjectData> = {
             "Convex",
         ],
         liveUrl: "https://nexboard.sakshamsingh.dev",
-        githubUrl: "https://github.com/sakshamsingh/NexBoard",
+        githubUrl: "https://github.com/spine-ctrl/NexBoard",
         features: [
             "Pre-configured Next.js setup with TypeScript",
             "Tailwind CSS and Shadcn UI integration",
@@ -245,7 +245,7 @@ export const projectsData: Record<string, ProjectData> = {
         imageUrl: "/mc-webstore/image.png",
         technologies: ["Java", "Spigot/Paper", "MySQL", "Maven"],
         liveUrl: "https://store.gamestash.net",
-        githubUrl: "https://github.com/sakshamsingh/mc-webstore",
+        githubUrl: "https://github.com/spine-ctrl/mc-webstore",
         features: [
             "Secure payment processing integration",
             "In-game item delivery system",
@@ -267,7 +267,7 @@ export const projectsData: Record<string, ProjectData> = {
         imageUrl: "/prettylogs/image.png",
         technologies: ["TypeScript", "Node.js", "NPM"],
         liveUrl: "https://prettylogs.sakshamsingh.dev",
-        githubUrl: "https://github.com/sakshamsingh/prettylogs",
+        githubUrl: "https://github.com/spine-ctrl/prettylogs",
         features: [
             "Beautiful color-coded console output",
             "Simple and intuitive API",
@@ -296,7 +296,7 @@ export const projectsData: Record<string, ProjectData> = {
             "Framer Motion",
         ],
         liveUrl: "https://visolex.vercel.app",
-        githubUrl: "https://github.com/sakshamsingh/nithin-portfolio",
+        githubUrl: "https://github.com/spine-ctrl/nithin-portfolio",
         features: [
             "Modern and responsive design",
             "Smooth animations with Framer Motion",

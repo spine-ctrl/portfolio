@@ -24,6 +24,7 @@ import {
     SiGithub,
 } from "react-icons/si";
 import { FaJava } from "react-icons/fa";
+import { FaXTwitter } from "react-icons/fa6";
 import { useEffect, useState } from "react";
 
 export default function Home() {
@@ -150,7 +151,7 @@ export default function Home() {
                         </p>
                         <div className="flex flex-wrap gap-3">
                             <a
-                                href="https://github.com/sakshamsingh"
+                                href="https://github.com/spine-ctrl"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="inline-flex items-center gap-2 px-4 py-2 bg-background-button rounded-full text-sm text-gray-300 hover:text-white hover:bg-background-button/70 transition-all duration-300"
@@ -159,20 +160,29 @@ export default function Home() {
                                 GitHub
                             </a>
                             <a
-                                href="mailto:sakshamsingh.dev@gmail.com"
-                                className="inline-flex items-center gap-2 px-4 py-2 bg-background-button rounded-full text-sm text-gray-300 hover:text-white hover:bg-background-button/70 transition-all duration-300"
-                            >
-                                <Mail className="w-4 h-4" />
-                                Email
-                            </a>
-                            <a
-                                href="https://linkedin.com/in/saksham-singh"
+                                href="https://www.linkedin.com/in/saksham-singh-73b79043b/"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="inline-flex items-center gap-2 px-4 py-2 bg-background-button rounded-full text-sm text-gray-300 hover:text-white hover:bg-background-button/70 transition-all duration-300"
                             >
                                 <Linkedin className="w-4 h-4" />
                                 LinkedIn
+                            </a>
+                            <a
+                                href="https://x.com/spIne6969"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex items-center gap-2 px-4 py-2 bg-background-button rounded-full text-sm text-gray-300 hover:text-white hover:bg-background-button/70 transition-all duration-300"
+                            >
+                                <FaXTwitter className="w-4 h-4" />
+                                X
+                            </a>
+                            <a
+                                href="mailto:singhsakshamctrl@gmail.com"
+                                className="inline-flex items-center gap-2 px-4 py-2 bg-background-button rounded-full text-sm text-gray-300 hover:text-white hover:bg-background-button/70 transition-all duration-300"
+                            >
+                                <Mail className="w-4 h-4" />
+                                Email
                             </a>
                         </div>
                     </div>

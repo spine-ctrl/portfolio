@@ -1,6 +1,5 @@
 import {
     Github,
-    Instagram,
     Linkedin,
     Menu,
     X,
@@ -10,6 +9,7 @@ import {
     Mail,
     ChevronRight,
 } from "lucide-react";
+import { FaXTwitter } from "react-icons/fa6";
 import "../index.css";
 import { Link, useLocation } from "react-router-dom";
 import { useState, useEffect } from "react";
@@ -82,7 +82,7 @@ const Sidebar = () => {
                     </div>
                     <div className="flex flex-row justify-center gap-3 mt-6">
                         <a
-                            href="https://github.com/sakshamsingh"
+                            href="https://github.com/spine-ctrl"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="p-3 bg-background-card rounded-xl hover:bg-background-button/50 transition-all duration-300 hover:scale-110"
@@ -94,7 +94,7 @@ const Sidebar = () => {
                             />
                         </a>
                         <a
-                            href="https://www.linkedin.com/in/saksham-singh/"
+                            href="https://www.linkedin.com/in/saksham-singh-73b79043b/"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="p-3 bg-background-card rounded-xl hover:bg-background-button/50 transition-all duration-300 hover:scale-110"
@@ -106,13 +106,23 @@ const Sidebar = () => {
                             />
                         </a>
                         <a
-                            href="https://www.instagram.com/sakshamsingh/"
+                            href="https://x.com/spIne6969"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="p-3 bg-background-card rounded-xl hover:bg-background-button/50 transition-all duration-300 hover:scale-110"
-                            aria-label="Instagram"
+                            aria-label="X"
                         >
-                            <Instagram
+                            <FaXTwitter
+                                size={20}
+                                className="text-gray-400 hover:text-white transition-colors"
+                            />
+                        </a>
+                        <a
+                            href="mailto:singhsakshamctrl@gmail.com"
+                            className="p-3 bg-background-card rounded-xl hover:bg-background-button/50 transition-all duration-300 hover:scale-110"
+                            aria-label="Email"
+                        >
+                            <Mail
                                 size={20}
                                 className="text-gray-400 hover:text-white transition-colors"
                             />

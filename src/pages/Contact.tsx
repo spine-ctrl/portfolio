@@ -1,6 +1,5 @@
 import "../index.css";
 import { FaLinkedin, FaGithub } from "react-icons/fa";
-import { FaDiscord } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
 import { Mail, MapPin, Clock, Send } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -46,7 +45,7 @@ export default function Contact() {
                             <div className="space-y-4">
                                 {/* Email contact */}
                                 <a
-                                    href="mailto:sakshamsingh.dev@gmail.com"
+                                    href="mailto:singhsakshamctrl@gmail.com"
                                     className="flex items-center gap-4 p-4 bg-background-button/30 rounded-2xl hover:bg-background-button/50 transition-all duration-300 group"
                                 >
                                     <div className="bg-teal-500/10 p-3 rounded-full group-hover:bg-teal-500/20 transition-colors">
@@ -57,7 +56,7 @@ export default function Contact() {
                                             Email
                                         </h3>
                                         <p className="text-sm md:text-base text-gray-300 group-hover:text-teal-500 transition-colors">
-                                            sakshamsingh.dev@gmail.com
+                                            singhsakshamctrl@gmail.com
                                         </p>
                                     </div>
                                 </a>
@@ -106,7 +105,7 @@ export default function Contact() {
                                 I usually get back within a day. Let's start a
                                 conversation!
                             </p>
-                            <a href="mailto:sakshamsingh.dev@gmail.com">
+                            <a href="mailto:singhsakshamctrl@gmail.com">
                                 <Button className="w-full py-3 md:py-4 bg-white text-black hover:bg-background-primary hover:text-white rounded-2xl transition-all duration-300 hover:scale-105 flex items-center justify-center gap-2">
                                     <Send className="w-5 h-5" />
                                     <span>Send Email</span>
@@ -132,7 +131,7 @@ export default function Contact() {
                             </p>
                             <div className="grid grid-cols-1 gap-4">
                                 <a
-                                    href="https://github.com/sakshamsingh"
+                                    href="https://github.com/spine-ctrl"
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="bg-background-card p-5 md:p-6 rounded-3xl flex items-center gap-4 hover:bg-background-button/50 transition-all duration-300 group hover:scale-105"
@@ -152,7 +151,7 @@ export default function Contact() {
                                 </a>
 
                                 <a
-                                    href="https://www.linkedin.com/in/saksham-singh"
+                                    href="https://www.linkedin.com/in/saksham-singh-73b79043b/"
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="bg-background-card p-5 md:p-6 rounded-3xl flex items-center gap-4 hover:bg-background-button/50 transition-all duration-300 group hover:scale-105"
@@ -171,26 +170,24 @@ export default function Contact() {
                                 </a>
 
                                 <a
-                                    href="https://discord.com/users/sakshamsingh"
-                                    target="_blank"
-                                    rel="noopener noreferrer"
+                                    href="mailto:singhsakshamctrl@gmail.com"
                                     className="bg-background-card p-5 md:p-6 rounded-3xl flex items-center gap-4 hover:bg-background-button/50 transition-all duration-300 group hover:scale-105"
                                 >
-                                    <div className="bg-indigo-500/10 p-3 rounded-full group-hover:bg-indigo-500/20 transition-colors">
-                                        <FaDiscord className="text-2xl md:text-3xl text-indigo-500" />
+                                    <div className="bg-teal-500/10 p-3 rounded-full group-hover:bg-teal-500/20 transition-colors">
+                                        <Mail className="text-2xl md:text-3xl text-teal-500" />
                                     </div>
                                     <div className="flex-1">
                                         <h3 className="text-base md:text-lg font-semibold">
-                                            Discord
+                                            Email
                                         </h3>
                                         <p className="text-gray-400 text-sm">
-                                            Direct messaging & community
+                                            singhsakshamctrl@gmail.com
                                         </p>
                                     </div>
                                 </a>
 
                                 <a
-                                    href="https://x.com/sakshamsingh_"
+                                    href="https://x.com/spIne6969"
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="bg-background-card p-5 md:p-6 rounded-3xl flex items-center gap-4 hover:bg-background-button/50 transition-all duration-300 group hover:scale-105"
