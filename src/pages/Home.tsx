@@ -26,6 +26,7 @@ import {
 import { FaJava } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
 import { useEffect, useState } from "react";
+import { fetchPublicRepoCount } from "@/lib/github";
 
 export default function Home() {
     const [githubStats, setGithubStats] = useState({
@@ -59,23 +60,13 @@ export default function Home() {
 
         let cancelled = false;
 
-        // Pull the public repository count from the GitHub account
-        fetch("https://api.github.com/users/spine-ctrl")
-            .then((response) =>
-                response.ok
-                    ? (response.json() as Promise<{ public_repos?: number }>)
-                    : null,
-            )
-            .then((data) => {
-                const repos = data?.public_repos;
-                if (cancelled || typeof repos !== "number") return;
-                animateValue(0, repos, 1000, (val) =>
-                    setGithubStats((prev) => ({ ...prev, repos: val })),
-                );
-            })
-            .catch(() => {
-                // Leave the count at zero if the GitHub API is unavailable
-            });
+        // Pull the live public repository count for the GitHub account
+        fetchPublicRepoCount().then((repos) => {
+            if (cancelled || repos === null) return;
+            animateValue(0, repos, 1000, (val) =>
+                setGithubStats((prev) => ({ ...prev, repos: val })),
+            );
+        });
 
         return () => {
             cancelled = true;
